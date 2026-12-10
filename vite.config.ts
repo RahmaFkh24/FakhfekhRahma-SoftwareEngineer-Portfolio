@@ -17,4 +17,5 @@ export default defineConfig({
       preset: "node-server",
     }),
   ],
+  base: "/FakhfekhRahma-SoftwareEngineer-Portfolio/",
 });
