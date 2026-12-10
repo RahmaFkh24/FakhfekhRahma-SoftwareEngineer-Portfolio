@@ -197,24 +197,10 @@ export const projects = [
     learnings: "Distributed systems require careful interface design and error handling.",
     org: "GitHub · Personal", year: "2026", cat: "Software", icon: "data" as const, tagline: "A distributed Java application to manage a car repair shop.", tags: ["Java", "RMI", "Distributed"], bg: "linear-gradient(135deg, oklch(0.4 0.03 260), oklch(0.2 0.02 260))", desc: "A distributed Java application based on RMI (Remote Method Invocation) to manage a car repair system."
   },
-  {
-    slug: "keylogger-analysis", repo: "https://github.com/RahmaFkh24/Cybersecurity-Learning-Labs-keyLoggerAnalysis", title: "Keylogger Analysis", role: "Learner", duration: "Personal project", team: "Solo",
-    overview: "A cybersecurity learning lab that studies keylogger behaviour in a controlled environment to understand threats and detection.",
-    problem: "Understanding attacker tools is essential to build effective defences.",
-    goals: ["Understand keylogger mechanisms", "Analyse behaviour safely", "Identify detection signals"],
-    process: [
-      { t: "Setup", d: "Prepare an isolated lab environment." },
-      { t: "Analysis", d: "Observe and document the behaviour." },
-      { t: "Defense", d: "Identify indicators and mitigations." },
-    ],
-    features: ["Isolated lab", "Behaviour analysis", "Detection notes"],
-    outcomes: ["Documented findings for defensive security"],
-    learnings: "Security is learned best by understanding the attacker's perspective.",
-    org: "GitHub · Cybersecurity lab", year: "2026", cat: "Security", icon: "data" as const, tagline: "A cybersecurity lab analysing how keyloggers work and how to detect them.", tags: ["Cybersecurity", "Analysis"], bg: "linear-gradient(135deg, oklch(0.35 0.08 145), oklch(0.17 0.04 150))", desc: "A hands-on cybersecurity learning lab focused on analysing keylogger behaviour for defensive purposes."
-  },
 ];
 
 export const experience = [
+  { year: "2026", date: "Oct – Dec 2026 (3 months)", title: "Python Developer Intern", org: "Synent Technologies", points: ["Completed a three-month internship focused on Python development."] },
   { year: "2026", date: "Feb – Mar 2026", title: "Data Science Intern", org: "Customer Loyalty Prediction", points: ["Built a customer-loyalty prediction workflow with SQL, Python, Pandas and Scikit-learn.", "Prepared and transformed data through feature engineering and model development.", "Connected results to Power BI visualizations for business interpretation."] },
   { year: "2025", date: "Feb – May 2025", title: "Software Development Intern", org: "DAS HAUS", points: ["Developed a MERN-stack social media management app (React, Node.js, Express, MongoDB).", "Modeled user and publication data; integrated Facebook and Instagram APIs.", "Built a performance dashboard and post-scheduling workflows."] },
   { year: "2024", date: "Jun – Jul 2024", title: "Mobile Development Intern", org: "VISS", points: ["Developed Flutter features with database interactions, notifications and reactive UIs.", "Collaborated with backend developers to improve the user experience."] },

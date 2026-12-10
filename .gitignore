@@ -15,6 +15,17 @@ dist-ssr
 .tanstack/**
 .nitro
 *.local
+coverage
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Operating system files
+**/desktop.ini
+Thumbs.db
 
 # Wrangler / Cloudflare
 .wrangler/

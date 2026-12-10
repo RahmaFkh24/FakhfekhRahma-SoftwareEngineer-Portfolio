@@ -1,10 +1,23 @@
+/* eslint-disable prettier/prettier */
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Mock, icons } from "@/components/portfolio/mock";
 import { Reveal, CountUp } from "@/components/portfolio/reveal";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Award, BadgeCheck, Brain, Briefcase, Download, Github, Languages, Linkedin, Copy, FileText, GraduationCap, Mail, MapPin, Moon, Phone, Sun } from "lucide-react";
-import { githubUser, profile, projects, experience, education, skillGroups, languages, certifications, certSlug, marquee, glance } from "@/lib/portfolio-data";
+import {
+  githubUser,
+  profile,
+  projects,
+  experience,
+  education,
+  skillGroups,
+  languages,
+  certifications,
+  certSlug,
+  marquee,
+  glance,
+} from "@/lib/portfolio-data";
 
 const cvUrl = `${import.meta.env.BASE_URL}Fakhfekh_Rahma-AIEngineer.pdf`;
 
@@ -207,7 +220,7 @@ function Index() {
 
           {tab === "experience" && (
             <section key="e" className="animate-in fade-in slide-in-from-bottom-4 duration-500">
-              <SecHead title="Experience" text="Data science, full-stack and mobile internships — since 2023." />
+              <SecHead title="Experience" text="Python, data science, full-stack and mobile internships — since 2023." />
               <div className="mb-14 max-w-[860px] space-y-3 text-lg text-muted-foreground">
                 <span className="text-xs font-semibold uppercase tracking-[0.08em]">About</span>
                 <p>Software engineering student specializing in applied machine learning, predictive analytics and data-driven applications.</p>
