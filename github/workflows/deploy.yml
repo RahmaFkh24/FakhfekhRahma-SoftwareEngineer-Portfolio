@@ -33,11 +33,15 @@ jobs:
       - name: Build project
         run: npm run build
 
+      - name: Verify static output
+        run: |
+          ls -la .output/public
+          test -f .output/public/index.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
-
+          path: ./.output/public
   deploy:
     environment:
       name: github-pages
